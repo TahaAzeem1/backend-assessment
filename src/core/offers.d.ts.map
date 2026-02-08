@@ -1,0 +1,1 @@
+{"version":3,"file":"offers.d.ts","sourceRoot":"","sources":["offers.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,KAAK,GAAG;IAClB,EAAE,EAAE,MAAM,CAAC;IACX,KAAK,EAAE,MAAM,CAAC;IACd,WAAW,EAAE,MAAM,CAAC;IAEpB,eAAe,CAAC,EAAE,MAAM,CAAC;CAC1B,CAAC;AAEF,eAAO,MAAM,MAAM,EAAE,KAAK,EAuBzB,CAAC"}
